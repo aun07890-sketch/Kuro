@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS Ultra</string>
+    <string name="accessibility_description">อ่านข้อความบนหน้าจอและช่วยกดปุ่ม/พิมพ์ข้อความอัตโนมัติตามคำสั่ง AI</string>
+</resources>
